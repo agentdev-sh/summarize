@@ -32,3 +32,4 @@ patchedDependencies:
   adm-zip@0.6.0: patches/adm-zip@0.6.0.patch
   # Upstream has no patched release for GHSA-w3rx-r6r6-pgpr and GHSA-5p2g-fcmc-qvqq.
   image-size@2.0.2: patches/image-size@2.0.2.patch
+trustLockfile: true
